@@ -200,12 +200,9 @@ $ cmake ..
 $ make
 ```
 After building, you will find the ALPR application in MyDir.
+![](/home/shakespeare/Public/ELI-ALPR/outputs/Images/Installation_steps_ELI_ALPR.png)
+![](/home/shakespeare/Public/ELI-ALPR/outputs/Images/ELI-ALPR_Succesfully_installed.png)
 
-![alt text](../outputs/Images/Installation_steps_ELI_ALPR.png)
-
-![Installation_steps](../outputs/Images/Installation_steps_ELI_ALPR.png)
-
-![alt text](../outputs/Images/ELI-ALPR_Succesfully_installed.png)
 
 ### Running the Application
 ```bash
