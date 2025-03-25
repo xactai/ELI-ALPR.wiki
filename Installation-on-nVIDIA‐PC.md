@@ -1,4 +1,3 @@
-# Installation on nVIDIA-PC
 
 ## Dependencies
 
@@ -200,8 +199,12 @@ $ cmake ..
 $ make
 ```
 After building, you will find the ALPR application in MyDir.
-![](/home/shakespeare/Public/ELI-ALPR/outputs/Images/Installation_steps_ELI_ALPR.png)
-![](/home/shakespeare/Public/ELI-ALPR/outputs/Images/ELI-ALPR_Succesfully_installed.png)
+
+![Installation_steps_ELI_ALPR](https://github.com/user-attachments/assets/852dee23-3c7e-45d4-b7d1-54fb6a62e452)
+
+
+![ELI-ALPR_Succesfully_installed](https://github.com/user-attachments/assets/08870ad3-dd34-4a67-ad39-052e509b3adc)
+
 
 
 ### Running the Application
